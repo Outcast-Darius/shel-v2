@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>profile/account center</title>
+<style>
+body{
+        background: linear-gradient(to bottom,#7226FF,#010030),linear-gradient(to left,#F042FF,#7226FF),linear-gradient(45deg,#5a09f1,#e307f7);    
+        padding: 0;    
+        margin: 0;
+        background-blend-mode: multiply;
+        align-items: center;
+        display: flex   ;
+        flex-direction: column;
+        height: 100vh;
+        margin-top: 0;
+        padding-top: 0;    
+        transition: all 0.8s ease-in-out;
+        background-image: ();
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+
+
+}
+form {
+    box-sizing: border-box;
+    border-radius: 10px;
+    width: 40%;
+    background: linear-gradient(to bottom,#5a04f8,#5f0185);
+    padding: 1rem;
+    align-items: center;
+    box-sizing: 0 0 15px;
+    animation: glow 2s infinite alternate;
+    transition: all 0.8s ease-in-out;
+    backdrop-filter: blur(40px);
+    text-align: center;
+
+
+
+}
+header{
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 1rem 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+
+}
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin-left: 25%;
+    width: 50%;
+    border-radius: 0.625rem;
+    background-color: white;
+    height: 2rem;
+
+}
+nav a{
+    color: black;
+    text-decoration: none;
+    margin: 0 1rem;
+    font-size: 1rem;
+
+}
+nav a:hover{
+    font-weight: bold;
+    transition: color 0.3s ease;
+
+}
+.profile-photo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1rem;
+    width: 5rem;
+    height: 5rem;
+    background-color: white;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-left: 40%;
+    display: block;
+    object-fit: cover;
+
+
+
+}
+img#profileImg{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    overflow: hidden;
+    
+
+}
+#logout{
+    background-color: #6C169C;
+    color: white;
+    padding: 0.45rem ;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 10px;
+    width: 30%;
+    align-items: center;
+    align-self: center;
+    box-shadow: 1px 1px 1px rgb(46, 1, 9);
+    margin-bottom: 1rem;
+    display: inline-block;
+
+}
+#login{
+    background-color: #160078;
+    color: #E8B783;
+    border: none;
+    padding: 0.45rem ;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 0%;
+    margin-bottom: 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   display: none;
+    box-shadow: 0 3px 10px #7226FF;
+    width: 30%;
+    margin-bottom: 1rem;
+
+}
+@media (max-width:768px){
+    form{
+        width: 80%;
+    }
+    nav{
+        width: 80%;
+        margin-left: 10%;
+
+    }
+    #logout,#login{
+        width: 50%;
+        margin-left: 15%;
+
+    }
+    #profileImg{
+        width: 80%;
+        height: 80%;
+
+    }
+
+
+}
+@keyframes glow {
+    0% {
+        box-shadow: 0 0 5px #7226FF, inset 0 0 5px #7226FF;
+    }
+    100% {
+        box-shadow: 0 0 20px #7226FF, inset 0 0 20px #7226FF;
+    }
+}
+#settings{
+    color: white;
+    cursor: pointer;
+    margin-top: 1rem;
+    
+}
+#pay{
+    background-color: #1101f1;
+    color: white;
+    padding: 0.5rem ;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 0 2px ;
+    margin-top: 1rem;
+    text-decoration: none;
+
+}
+a{
+    text-decoration: none;
+    color: white;
+
+}
+#vacate a{
+    color: blue;
+    cursor: pointer;
+    margin-top: 1rem;
+    text-decoration: underline;
+    text-shadow: 1px 0px 1px white;    
+    font-size: larger;
+
+}
+
+
+</style>
+
+</head>
+<body>
+     <header>
+    <nav>
+    <a href="index.html">Home</a>
+    <a href="BOOKING.HTML">Book</a>
+    
+    <a href="HOUSE.HTML">House</a>
+    
+    
+    </nav>
+    
+    
+    </header>
+        
+    <form action="">        
+        <div class="profile-photo" >
+            <!--<img src="/image/1000528038.jpg" alt="profile photo" id="profileImg" hidden>-->
+            <input type="file" id="upload" accept="image/*">
+            
+            
+        
+        
+        </div>
+        <div class=""> 
+            <p id="username">Username</p>
+            <p id="roomnumber">Room Number</p>
+            
+            
+            
+        </div>
+    
+    <button id="logout">LOG OUT</button>
+    <button id="login">LOG IN</button>
+    <div class="history">
+    <p id="history">Payment History</p>
+    <p id="hist"></p>
+    </p>
+    
+    <button id="pay"><a href="RENT.HTML">Pay</a></button>
+    
+    
+    <p id="vacate"><a href="VACATION.HTML">Vacate</a></p>
+    <p id="settings">⚙ Settings</p>
+    </form>
+    
+    <script>
+    const image=document.querySelector('Img');
+        const photo=document.getElementById('upload');
+        photo.addEventListener('change',function(){
+            const file=this.files[0];
+            if(file){
+                const reader=new FileReader();
+                reader.onload=function(){
+                    image.setAttribute('src',reader.result);
+                    
+                }
+                reader.readAsDataURL(file);
+            }
+        });
+        //image=photo.style.display='block';
+        
+        
+    </script>
+    
+</body>
+</html>
